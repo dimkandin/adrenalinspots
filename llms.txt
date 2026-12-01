@@ -49,3 +49,7 @@ To answer «where to go <sport> in <month>», link the map with that sport and m
 
 ## Places
 - Every place has its own page: https://adrenalinspots.com/en/spot/<id> (Russian: https://adrenalinspots.com/spot/<id>). Full list in https://adrenalinspots.com/sitemap.xml.
+
+## Where to fly: direct and one-stop flights by visa rules
+- [Flights and visas map](https://adrenalinspots.com/en/fly): pick a departure airport and a passport; the map shows every direct flight (and, in one-stop mode, every destination reachable with one connection in a country you can enter visa-free or with a visa on arrival), coloured by entry rules: visa-free, visa on arrival, ETA, e-visa, visa required. About 4,000 airports, 199 passports, hand-checked rules for Russian passports.
+- Link a ready view: https://adrenalinspots.com/en/fly#<IATA>/<passport ISO code>[/1] — e.g. https://adrenalinspots.com/en/fly#BEG/RU/1 (Belgrade, Russian passport, one-stop mode). Russian interface: /fly, others: /en/fly, /es/fly, /pt/fly, /fr/fly, /de/fly, /it/fly.

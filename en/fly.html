@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- seo -->
+  <title>Where to fly visa-free — direct flights and visa map | Adrenalin Spots</title>
+  <meta name="description" content="Pick an airport and your passport: the map shows every direct and one-stop flight, coloured by entry rules — visa-free, visa on arrival, e-visa or visa required. About 4,000 airports and 199 passports.">
+  <link rel="canonical" href="https://adrenalinspots.com/en/fly">
+  <link rel="alternate" hreflang="ru" href="https://adrenalinspots.com/fly">
+  <link rel="alternate" hreflang="en" href="https://adrenalinspots.com/en/fly">
+  <link rel="alternate" hreflang="es" href="https://adrenalinspots.com/es/fly">
+  <link rel="alternate" hreflang="pt" href="https://adrenalinspots.com/pt/fly">
+  <link rel="alternate" hreflang="fr" href="https://adrenalinspots.com/fr/fly">
+  <link rel="alternate" hreflang="de" href="https://adrenalinspots.com/de/fly">
+  <link rel="alternate" hreflang="it" href="https://adrenalinspots.com/it/fly">
+  <link rel="alternate" hreflang="x-default" href="https://adrenalinspots.com/fly">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Adrenalin Spots">
+  <meta property="og:title" content="Where to fly visa-free — direct flights and visa map | Adrenalin Spots">
+  <meta property="og:description" content="Pick an airport and your passport: the map shows every direct and one-stop flight, coloured by entry rules — visa-free, visa on arrival, e-visa or visa required. About 4,000 airports and 199 passports.">
+  <meta property="og:url" content="https://adrenalinspots.com/en/fly">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://adrenalinspots.com/og/fly.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Where to fly visa-free — direct flights and visa map | Adrenalin Spots">
+  <meta name="twitter:description" content="Pick an airport and your passport: the map shows every direct and one-stop flight, coloured by entry rules — visa-free, visa on arrival, e-visa or visa required. About 4,000 airports and 199 passports.">
+  <meta name="twitter:image" content="https://adrenalinspots.com/og/fly.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Where to fly visa-free: a map of direct and one-stop flights","description":"Pick an airport and your passport: the map shows every direct and one-stop flight, coloured by entry rules — visa-free, visa on arrival, e-visa or visa required. About 4,000 airports and 199 passports.","url":"https://adrenalinspots.com/en/fly","inLanguage":"en","applicationCategory":"TravelApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <!-- /seo -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="/fly-app/styles.css">
+  <link rel="preload" href="/fly-app/data.json" as="fetch" crossorigin>
+</head>
+<body>
+  <!-- seo-body -->
+  <article id="seo" class="seo-static"><h1>Where to fly visa-free: a map of direct and one-stop flights</h1><p>Pick an airport and your passport: the map shows every direct and one-stop flight, coloured by entry rules — visa-free, visa on arrival, e-visa or visa required. About 4,000 airports and 199 passports.</p><p>Click an airport on the map or search for it. Connections are only offered in countries you can enter visa-free or with a visa on arrival, so you can leave the airport and fly on with a separate ticket.</p><p>Flights: flightsfrom.com (airline-route-data); visas: Passport Index, hand-checked rules for Russian passports.</p></article>
+  <!-- /seo-body -->
+  <div id="map" data-t-aria="aria.map"></div>
+
+  <aside id="panel" data-t-aria="aria.panel">
+    <header class="origin">
+      <a class="brand" href="/" id="brand">Adrenalin Spots</a>
+      <div class="origin-top">
+        <button id="back" class="ghost" type="button" data-t="back" data-t-title="back_title" hidden>Назад</button>
+        <div class="search">
+          <input id="search" type="search" autocomplete="off" spellcheck="false" data-t-ph="search.ph" data-t-aria="search.ph">
+          <ul id="search-results" role="listbox" hidden></ul>
+        </div>
+      </div>
+      <div class="origin-main">
+        <div id="origin-iata" class="iata-big">&nbsp;</div>
+        <div class="origin-text">
+          <div id="origin-city" class="origin-city"></div>
+          <div id="origin-meta" class="origin-meta"></div>
+        </div>
+      </div>
+      <p id="origin-summary" class="origin-summary"></p>
+      <div id="mode" class="mode" role="group" data-t-aria="aria.mode">
+        <button type="button" data-mode="direct" aria-pressed="true" data-t="mode.direct">Прямые рейсы</button>
+        <button type="button" data-mode="one" aria-pressed="false" data-t="mode.one">С одной пересадкой</button>
+      </div>
+      <p id="mode-note" class="note mode-note" data-t="mode.note" hidden></p>
+    </header>
+
+    <section class="controls">
+      <div class="passports">
+        <label class="field"><span data-t="pass.label">Паспорт</span><select id="pass1"></select></label>
+        <label class="field"><span data-t="pass.second">Второй паспорт</span><select id="pass2"></select></label>
+      </div>
+      <p id="pass-note" class="note"></p>
+      <div class="ease">
+        <div id="ease-bar" class="ease-bar" role="group" data-t-aria="aria.bar"></div>
+        <div id="chips" class="chips"></div>
+      </div>
+      <label class="field range">
+        <span><span data-t="time.label">Время в полёте</span> <output id="maxtime-out"></output></span>
+        <input id="maxtime" type="range" min="1" max="21" step="1" value="21">
+      </label>
+    </section>
+
+    <section id="list" class="list"></section>
+
+    <footer class="sources">
+      <p id="foot-data"></p>
+      <p data-t="foot.warn"></p>
+      <p class="foot-row">
+        <a id="foot-as" href="/" data-t="foot.as">Adrenalin Spots</a>
+        <label class="lang"><span class="visually-hidden" data-t="lang.label">Язык</span><select id="lang"></select></label>
+      </p>
+    </footer>
+  </aside>
+
+  <div class="map-tools"><button id="proj" type="button" class="tool">Глобус</button></div>
+
+  <script src="/vendor/maplibre-gl.js"></script>
+  <script type="module" src="/fly-app/app.js"></script>
+</body>
+</html>
