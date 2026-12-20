@@ -906,6 +906,8 @@ export default {
   'card.also_peak': "Similaires, en pleine saison {in_month}",
   'card.km': "{v} km",
   'seo.nearby': "À proximité",
+  'seo.by_month': "Saison et météo mois par mois",
+  'seo.visa_ru': "Visa pour les citoyens russes : {v}",
   'divesuit.35': "3–5 mm",
   'divesuit.semidry': "semi-étanche 7–8 mm ou étanche",
   'card.divesuit_note': "Combinaison pour une plongée de 40 à 60 minutes. Si vous êtes frileux ou faites 2 à 3 plongées par jour, prenez un cran au-dessus : plus épaisse, avec cagoule ou sous-combinaison.",

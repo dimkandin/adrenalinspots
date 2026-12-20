@@ -906,6 +906,8 @@ export default {
   'card.also_peak': "Similares, con temporada excelente {in_month}",
   'card.km': "{v} km",
   'seo.nearby': "Cerca",
+  'seo.by_month': "Temporada y tiempo por meses",
+  'seo.visa_ru': "Visado para ciudadanos rusos: {v}",
   'divesuit.35': "3–5 mm",
   'divesuit.semidry': "semiseco de 7–8 mm o traje seco",
   'card.divesuit_note': "Traje para una inmersión de 40–60 minutos. Si eres friolero o haces 2–3 inmersiones al día, elige uno más abrigado: más grueso, con capucha o chaleco.",

@@ -906,6 +906,8 @@ export default {
   'card.also_peak': "Similar spots, also great {in_month}",
   'card.km': "{v} km",
   'seo.nearby': "Nearby",
+  'seo.by_month': "Season and weather by month",
+  'seo.visa_ru': "Visa for Russian citizens: {v}",
   'divesuit.35': "3–5 mm",
   'divesuit.semidry': "7–8 mm semi-dry, or drysuit",
   'card.divesuit_note': "Wetsuit for a 40–60-minute dive. If you get cold easily or do 2–3 dives a day, go one step warmer: thicker, with a hood or a vest.",

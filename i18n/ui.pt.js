@@ -906,6 +906,8 @@ export default {
   'card.also_peak': "Parecidos, em ótima temporada {in_month}",
   'card.km': "{v} km",
   'seo.nearby': "Perto",
+  'seo.by_month': "Temporada e clima mês a mês",
+  'seo.visa_ru': "Visto para cidadãos russos: {v}",
   'divesuit.35': "3–5 mm",
   'divesuit.semidry': "semisseca de 7–8 mm ou roupa seca",
   'card.divesuit_note': "Roupa para um mergulho de 40–60 minutos. Se você sente frio fácil ou faz 2–3 mergulhos por dia, escolha uma mais quente: mais grossa, com capuz ou colete.",

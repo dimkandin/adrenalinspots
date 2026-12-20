@@ -906,6 +906,8 @@ export default {
   'card.also_peak': "Ähnliche Spots mit bester Saison {in_month}",
   'card.km': "{v} km",
   'seo.nearby': "In der Nähe",
+  'seo.by_month': "Saison und Wetter nach Monaten",
+  'seo.visa_ru': "Visum für russische Staatsbürger: {v}",
   'divesuit.35': "3–5 mm",
   'divesuit.semidry': "Halbtrocken 7–8 mm oder Trockenanzug",
   'card.divesuit_note': "Anzug für einen Tauchgang von 40–60 Minuten. Wer schnell friert oder 2–3 Tauchgänge am Tag macht, nimmt eine Stufe wärmer: dicker, mit Kopfhaube oder Unterziehweste.",

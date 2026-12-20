@@ -906,6 +906,8 @@ export default {
   'card.also_peak': "Simili, in stagione ottima {in_month}",
   'card.km': "{v} km",
   'seo.nearby': "Nelle vicinanze",
+  'seo.by_month': "Stagione e meteo mese per mese",
+  'seo.visa_ru': "Visto per i cittadini russi: {v}",
   'divesuit.35': "3–5 mm",
   'divesuit.semidry': "semistagna 7–8 mm o stagna",
   'card.divesuit_note': "Muta per un'immersione di 40–60 minuti. Se soffri il freddo o fai 2–3 immersioni al giorno, scegli un gradino più calda: più spessa, con cappuccio o sottomuta.",
